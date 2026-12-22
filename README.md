@@ -1,37 +1,53 @@
+<!-- ================================================= -->
+<!--                  HEADER                           -->
+<!-- ================================================= -->
+
 <h1 align="center">
   <img
     src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=700&size=38&duration=3000&pause=1200&color=B58ACB&center=true&vCenter=true&width=700&height=75&lines=SALSABIL+DIDJAOUI;Computer+Science+Student;Future+Software+Engineer"
     alt="Salsabil Didjaoui"
   />
 </h1>
+
 <p align="center">
   <b>Information Systems & Software Engineering</b>
 </p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/L3%20Informatique-8E6AAF?style=flat-square"/>
   <img src="https://img.shields.io/badge/ISIL-B58ACB?style=flat-square"/>
   <img src="https://img.shields.io/badge/Algeria-D9A6BC?style=flat-square"/>
 </p>
+
 <p align="center">
   <a href="https://github.com/salsabil-did">
     <img src="https://img.shields.io/badge/GitHub-salsabil--did-8E6AAF?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
+---
+
+<!-- ================================================= -->
+<!--                  ABOUT ME                         -->
+<!-- ================================================= -->
+
 <h2 align="center">About Me</h2>
 
 <p align="center">
   <i>Curious mind. Creative thinking. Passion for technology.</i>
 </p>
+
 <p align="center">
   Hello! I'm <b>Salsabil Didjaoui</b>, a third-year Computer Science
   student at <b>University of Echahid Cheikh Larbi Tebessi</b>,
   Tébessa, Algeria.
 </p>
+
 <p align="center">
   Currently pursuing my Bachelor's degree in
   <b>Ingénierie des Systèmes d'Information et du Logiciel (ISIL)</b>.
 </p>
+
 <p align="center">
   Interested in programming, software development, databases,
   and the design of information systems.
@@ -59,6 +75,12 @@
     </td>
   </tr>
 </table>
+
+---
+
+<!-- ================================================= -->
+<!--                  TECHNICAL SKILLS                 -->
+<!-- ================================================= -->
 
 <h2 align="center">Technical Skills</h2>
 
