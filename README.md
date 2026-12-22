@@ -18,56 +18,6 @@
 
 ---
 
-## About Me
-
-I'm Salsabil Didjaoui, a third-year Computer Science student at the University of Echahid Cheikh Larbi Tebessi, Tébessa, Algeria.
-
-Currently pursuing a Bachelor's degree in Ingénierie des Systèmes d'Information et du Logiciel (ISIL).
-
-I'm passionate about programming, software development, databases, and information systems.
-
-Name          : Salsabil Didjaoui
-Education     : L3 Informatique
-Specialization: ISIL
-University    : University of Tébessa
-Focus         : Software Engineering
-Mindset       : Learn • Create • Improve
----
-
-## Technical Skills
-
-Programming Languages
-
-Java · Python · JavaScript · C++
-
-Web Technologies
-
-HTML · CSS · JavaScript · DOM
-
-Databases
-
-Firebase · SQLite · PostgreSQL
-
-Tools & Platforms
-
-Git · GitHub · VS Code · Linux · Windows
-
-Academic & Technical Concepts
-
-UML · BPMN · Socket · RMI · ERP · Odoo
-
----
-
-## Currently Exploring
-
-- Software Engineering
-- Web Development
-- Database Management
-- Network Programming
-- Information Systems
-- ERP Solutions
-
----
 
 ## GitHub Statistics
 
