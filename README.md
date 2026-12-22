@@ -1,12 +1,9 @@
-<!-- ================================================= -->
-<!--                  HEADER                           -->
-<!-- ================================================= -->
+<!-- =============== INTRO =============== -->
 
 <h1 align="center">
-  <img
-    src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=700&size=38&duration=3000&pause=1200&color=B58ACB&center=true&vCenter=true&width=700&height=75&lines=SALSABIL+DIDJAOUI;Computer+Science+Student;Future+Software+Engineer"
-    alt="Salsabil Didjaoui"
-  />
+  <a href="https://github.com/salsabil-did">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=700&size=38&duration=3000&pause=1200&color=B58ACB&center=true&vCenter=true&width=650&height=70&lines=SALSABIL+DIDJAOUI;Computer+Science+Student;Future+Software+Engineer" alt="Salsabil Didjaoui" />
+  </a>
 </h1>
 
 <p align="center">
@@ -14,103 +11,83 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/L3%20Informatique-8E6AAF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ISIL-B58ACB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Algeria-D9A6BC?style=flat-square"/>
+  <img src="https://img.shields.io/badge/L3%20Informatique-9B7EBD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ISIL-BB9ACB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Algeria-E6B8C8?style=flat-square"/>
+</p>
+
+---
+
+## About Me
+
+I'm Salsabil Didjaoui, a third-year Computer Science student at the University of Echahid Cheikh Larbi Tebessi, Tébessa, Algeria.
+
+Currently pursuing a Bachelor's degree in Ingénierie des Systèmes d'Information et du Logiciel (ISIL).
+
+I'm passionate about programming, software development, databases, and information systems.
+
+Name          : Salsabil Didjaoui
+Education     : L3 Informatique
+Specialization: ISIL
+University    : University of Tébessa
+Focus         : Software Engineering
+Mindset       : Learn • Create • Improve
+---
+
+## Technical Skills
+
+Programming Languages
+
+Java · Python · JavaScript · C++
+
+Web Technologies
+
+HTML · CSS · JavaScript · DOM
+
+Databases
+
+Firebase · SQLite · PostgreSQL
+
+Tools & Platforms
+
+Git · GitHub · VS Code · Linux · Windows
+
+Academic & Technical Concepts
+
+UML · BPMN · Socket · RMI · ERP · Odoo
+
+---
+
+## Currently Exploring
+
+- Software Engineering
+- Web Development
+- Database Management
+- Network Programming
+- Information Systems
+- ERP Solutions
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=salsabil-did&show_icons=true&hide_border=true&bg_color=1A1428&title_color=C9A0DC&icon_color=D8B4E2&text_color=E8DDF0" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=salsabil-did&layout=compact&hide_border=true&bg_color=1A1428&title_color=C9A0DC&text_color=E8DDF0" width="42%"/>
+</p>
+
+---
+
+<p align="center">
+  <b>Building knowledge, one line of code at a time.</b>
 </p>
 
 <p align="center">
   <a href="https://github.com/salsabil-did">
-    <img src="https://img.shields.io/badge/GitHub-salsabil--did-8E6AAF?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Explore%20My%20GitHub-8E6AAF?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
----
-
-<!-- ================================================= -->
-<!--                  ABOUT ME                         -->
-<!-- ================================================= -->
-
-<h2 align="center">About Me</h2>
-
 <p align="center">
-  <i>Curious mind. Creative thinking. Passion for technology.</i>
+  <sub>Made with care by Salsabil Didjaoui · 2026</sub>
 </p>
-
-<p align="center">
-  Hello! I'm <b>Salsabil Didjaoui</b>, a third-year Computer Science
-  student at <b>University of Echahid Cheikh Larbi Tebessi</b>,
-  Tébessa, Algeria.
-</p>
-
-<p align="center">
-  Currently pursuing my Bachelor's degree in
-  <b>Ingénierie des Systèmes d'Information et du Logiciel (ISIL)</b>.
-</p>
-
-<p align="center">
-  Interested in programming, software development, databases,
-  and the design of information systems.
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <b>EDUCATION</b><br/>
-      L3 Computer Science
-    </td>
-    <td align="center" width="50%">
-      <b>SPECIALIZATION</b><br/>
-      ISIL
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>UNIVERSITY</b><br/>
-      University of Tébessa
-    </td>
-    <td align="center">
-      <b>LOCATION</b><br/>
-      Tébessa, Algeria
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- ================================================= -->
-<!--                  TECHNICAL SKILLS                 -->
-<!-- ================================================= -->
-
-<h2 align="center">Technical Skills</h2>
-
-<p align="center">
-  <i>Technologies and tools I have studied and explored.</i>
-</p>
-
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Programming Languages</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Java-8E6AAF?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Python-9B7EBD?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/JavaScript-BB9ACB?style=flat-square&logo=javascript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/C%2B%2B-8E6AAF?style=flat-square&logo=cplusplus&logoColor=white"/>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Web Development</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-9B7EBD?style=flat-square&logo=html5&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS3-BB9ACB?style=flat-square&logo=css3&logoColor=white"/>
-        <img src="https://img.shields.io/badge/DOM-8E6AAF?style=flat-square"/>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3 align="center">Databases</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/PostgreSQL-8E6AAF?style=flat-square&logo=postgresql&logoColor=white"/>
-        <img src="https://img.shields.io/badge/SQLite-9B7EBD?style=flat-square&logo=sqlite&logoColor=white"/>
