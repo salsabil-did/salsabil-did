@@ -1,29 +1,116 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:F4B6D2,50:C8A2C8,100:9370DB&height=100&section=header&text=✧%20WELCOME%20✧&fontSize=25&fontColor=ffffff&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=38&pause=1200&color=C084C8&center=true&vCenter=true&width=500&height=65&lines=Salsabil;ISIL+Student;Future+Developer;Always+Learning+%E2%9C%A8" alt="Typing SVG"/>Computer Science Student | Information Systems
+<!-- ================================================= -->
+<!--                  HEADER                           -->
+<!-- ================================================= -->
 
-Learning, creating & growing. 🌷
+<h1 align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=700&size=38&duration=3000&pause=1200&color=B58ACB&center=true&vCenter=true&width=700&height=75&lines=SALSABIL+DIDJAOUI;Computer+Science+Student;Future+Software+Engineer"
+    alt="Salsabil Didjaoui"
+  />
+</h1>
+
+<p align="center">
+  <b>Information Systems & Software Engineering</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/L3%20Informatique-8E6AAF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ISIL-B58ACB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Algeria-D9A6BC?style=flat-square"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/salsabil-did">
+    <img src="https://img.shields.io/badge/GitHub-salsabil--did-8E6AAF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-💜 About Me
+<!-- ================================================= -->
+<!--                  ABOUT ME                         -->
+<!-- ================================================= -->
 
-🎓 ISIL Student
-💻 Exploring Software Development
-🗄️ Interested in Information Systems & Databases
-🌱 Growing one line of code at a time.
+<h2 align="center">About Me</h2>
 
-🎀 Tools & Technologies
+<p align="center">
+  <i>Curious mind. Creative thinking. Passion for technology.</i>
+</p>
 
-"HTML5" (https://img.shields.io/badge/HTML5-EA8BB5?style=flat-square&logo=html5&logoColor=white)
-"CSS3" (https://img.shields.io/badge/CSS3-BB91D1?style=flat-square&logo=css3&logoColor=white)
-"JavaScript" (https://img.shields.io/badge/JavaScript-D8B4E2?style=flat-square&logo=javascript&logoColor=333)
-"Git" (https://img.shields.io/badge/Git-EA8BB5?style=flat-square&logo=git&logoColor=white)
-"GitHub" (https://img.shields.io/badge/GitHub-BB91D1?style=flat-square&logo=github&logoColor=white)
-"Odoo" (https://img.shields.io/badge/Odoo-C8A2C8?style=flat-square&logo=odoo&logoColor=white)
+<p align="center">
+  Hello! I'm <b>Salsabil Didjaoui</b>, a third-year Computer Science
+  student at <b>University of Echahid Cheikh Larbi Tebessi</b>,
+  Tébessa, Algeria.
+</p>
 
-🌙 My GitHub
+<p align="center">
+  Currently pursuing my Bachelor's degree in
+  <b>Ingénierie des Systèmes d'Information et du Logiciel (ISIL)</b>.
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=salsabil-did&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github" width="90%"/>---
+<p align="center">
+  Interested in programming, software development, databases,
+  and the design of information systems.
+</p>
 
-“Small steps, beautiful beginnings.” ✨
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <b>EDUCATION</b><br/>
+      L3 Computer Science
+    </td>
+    <td align="center" width="50%">
+      <b>SPECIALIZATION</b><br/>
+      ISIL
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>UNIVERSITY</b><br/>
+      University of Tébessa
+    </td>
+    <td align="center">
+      <b>LOCATION</b><br/>
+      Tébessa, Algeria
+    </td>
+  </tr>
+</table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9370DB,100:F4B6D2&height=90&section=footer" width="100%"/></div>
+---
+
+<!-- ================================================= -->
+<!--                  TECHNICAL SKILLS                 -->
+<!-- ================================================= -->
+
+<h2 align="center">Technical Skills</h2>
+
+<p align="center">
+  <i>Technologies and tools I have studied and explored.</i>
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Programming Languages</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Java-8E6AAF?style=flat-square&logo=openjdk&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Python-9B7EBD?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/JavaScript-BB9ACB?style=flat-square&logo=javascript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/C%2B%2B-8E6AAF?style=flat-square&logo=cplusplus&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Web Development</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/HTML5-9B7EBD?style=flat-square&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS3-BB9ACB?style=flat-square&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/DOM-8E6AAF?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3 align="center">Databases</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PostgreSQL-8E6AAF?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SQLite-9B7EBD?style=flat-square&logo=sqlite&logoColor=white"/>
