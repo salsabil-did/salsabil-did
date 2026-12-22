@@ -1,140 +1,94 @@
-<img src="https://img.shields.io/badge/Firebase-BB9ACB?style=flat-square&logo=firebase&logoColor=white"/>
-      </p>
-    </td>
-    <td valign="top">
-      <h3 align="center">Tools & Platforms</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Git-8E6AAF?style=flat-square&logo=git&logoColor=white"/>
-        <img src="https://img.shields.io/badge/GitHub-9B7EBD?style=flat-square&logo=github&logoColor=white"/>
-        <img src="https://img.shields.io/badge/VS_Code-BB9ACB?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Linux-8E6AAF?style=flat-square&logo=linux&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Windows-9B7EBD?style=flat-square&logo=windows&logoColor=white"/>
-      </p>
-    </td>
-  </tr>
-</table>
-
-<h3 align="center">Software Engineering & Concepts</h3>
-
+<h1 align="center">
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=700&size=38&duration=3000&pause=1200&color=B58ACB&center=true&vCenter=true&width=700&height=75&lines=SALSABIL+DIDJAOUI;Computer+Science+Student;Future+Software+Engineer"
+    alt="Salsabil Didjaoui"
+  />
+</h1>
 <p align="center">
-  <img src="https://img.shields.io/badge/UML-8E6AAF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/BPMN-9B7EBD?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Socket-BB9ACB?style=flat-square"/>
-  <img src="https://img.shields.io/badge/RMI-8E6AAF?style=flat-square"/>
-  <img src="https://img.shields.io/badge/ERP-9B7EBD?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Odoo-BB9ACB?style=flat-square"/>
+  <b>Information Systems & Software Engineering</b>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/L3%20Informatique-8E6AAF?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ISIL-B58ACB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Algeria-D9A6BC?style=flat-square"/>
+</p>
+<p align="center">
+  <a href="https://github.com/salsabil-did">
+    <img src="https://img.shields.io/badge/GitHub-salsabil--did-8E6AAF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
----
-
-<!-- ================================================= -->
-<!--                  CURRENTLY EXPLORING              -->
-<!-- ================================================= -->
-
-<h2 align="center">Currently Exploring</h2>
+<h2 align="center">About Me</h2>
 
 <p align="center">
-  <i>Always learning, always evolving.</i>
+  <i>Curious mind. Creative thinking. Passion for technology.</i>
+</p>
+<p align="center">
+  Hello! I'm <b>Salsabil Didjaoui</b>, a third-year Computer Science
+  student at <b>University of Echahid Cheikh Larbi Tebessi</b>,
+  Tébessa, Algeria.
+</p>
+<p align="center">
+  Currently pursuing my Bachelor's degree in
+  <b>Ingénierie des Systèmes d'Information et du Logiciel (ISIL)</b>.
+</p>
+<p align="center">
+  Interested in programming, software development, databases,
+  and the design of information systems.
 </p>
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">
-      <h3>01</h3>
-      <b>Software Development</b><br/>
-      <sub>Programming & Software Design</sub>
+    <td align="center" width="50%">
+      <b>EDUCATION</b><br/>
+      L3 Computer Science
     </td>
-    <td align="center" width="33%">
-      <h3>02</h3>
-      <b>Web Technologies</b><br/>
-      <sub>JavaScript & DOM</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>03</h3>
-      <b>Network Programming</b><br/>
-      <sub>Socket & RMI</sub>
+    <td align="center" width="50%">
+      <b>SPECIALIZATION</b><br/>
+      ISIL
     </td>
   </tr>
   <tr>
     <td align="center">
-      <h3>04</h3>
-      <b>Information Systems</b><br/>
-      <sub>ERP & Odoo</sub>
+      <b>UNIVERSITY</b><br/>
+      University of Tébessa
     </td>
     <td align="center">
-      <h3>05</h3>
-      <b>System Modeling</b><br/>
-      <sub>UML & BPMN</sub>
-    </td>
-    <td align="center">
-      <h3>06</h3>
-      <b>Database Systems</b><br/>
-      <sub>SQL & Data Management</sub>
+      <b>LOCATION</b><br/>
+      Tébessa, Algeria
     </td>
   </tr>
 </table>
 
----
-
-<!-- ================================================= -->
-<!--                  GITHUB STATISTICS                -->
-<!-- ================================================= -->
-
-<h2 align="center">GitHub Statistics</h2>
+<h2 align="center">Technical Skills</h2>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=salsabil-did&show_icons=true&hide_border=true&bg_color=1A1428&title_color=C9A0DC&icon_color=D8B4E2&text_color=E8DDF0&border_radius=12"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=salsabil-did&layout=compact&hide_border=true&bg_color=1A1428&title_color=C9A0DC&text_color=E8DDF0&border_radius=12"
-    height="165"
-  />
+  <i>Technologies and tools I have studied and explored.</i>
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=salsabil-did&theme=tokyonight&background=1A1428&ring=C9A0DC&fire=E6B8C8&currStreakLabel=C9A0DC&sideLabels=C9A0DC&hide_border=true"
-    width="75%"
-  />
-</p>
-
----
-
-<!-- ================================================= -->
-<!--                  PERSONAL MOTTO                   -->
-<!-- ================================================= -->
-
-<h2 align="center">A Little Note</h2>
-
-<p align="center">
-  <i>
-    "Great things are built one line of code at a time."
-  </i>
-</p>
-
-<p align="center">
-  <b>Curiosity drives me. Knowledge empowers me. Code inspires me.</b>
-</p>
-
----
-
-<!-- ================================================= -->
-<!--                  FOOTER                           -->
-<!-- ================================================= -->
-
-
-<p align="center">
-  <a href="https://github.com/salsabil-did">
-    <img src="https://img.shields.io/badge/Explore%20My%20GitHub-8E6AAF?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <sub>Made with care by Salsabil Didjaoui · 2026</sub>
-</p>
-
-<p align="center">
-  <b>Thank you for visiting my profile 💜</b>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">Programming Languages</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Java-8E6AAF?style=flat-square&logo=openjdk&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Python-9B7EBD?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/JavaScript-BB9ACB?style=flat-square&logo=javascript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/C%2B%2B-8E6AAF?style=flat-square&logo=cplusplus&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">Web Development</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/HTML5-9B7EBD?style=flat-square&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/CSS3-BB9ACB?style=flat-square&logo=css3&logoColor=white"/>
+        <img src="https://img.shields.io/badge/DOM-8E6AAF?style=flat-square"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3 align="center">Databases</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/PostgreSQL-8E6AAF?style=flat-square&logo=postgresql&logoColor=white"/>
+        <img src="https://img.shields.io/badge/SQLite-9B7EBD?style=flat-square&logo=sqlite&logoColor=white"/>
