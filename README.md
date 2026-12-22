@@ -2,7 +2,7 @@
 
 <h1 align="center">
   <a href="https://github.com/salsabil-did">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=700&size=38&duration=3000&pause=1200&color=B58ACB&center=true&vCenter=true&width=650&height=70&lines=SALSABIL+DIDJAOUI;Computer+Science+Student;Future+Software+Engineer" alt="Salsabil Didjaoui" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=700&size=38&duration=3000&pause=1200&color=B58ACB&center=true&vCenter=true&width=650&height=70&lines=SALSABIL+DIDJAOUI;Computer+Science;Welcome" alt="Salsabil Didjaoui" />
   </a>
 </h1>
 
@@ -15,9 +15,6 @@
   <img src="https://img.shields.io/badge/ISIL-BB9ACB?style=flat-square"/>
   <img src="https://img.shields.io/badge/Algeria-E6B8C8?style=flat-square"/>
 </p>
-
----
-
 
 ## GitHub Statistics
 
